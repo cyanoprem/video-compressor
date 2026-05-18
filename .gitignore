@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Video files (don't commit large binaries to git)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.m4v
+*.flv
+*.wmv
+
+# Video folders used by compress.sh and any project-specific input/output dirs
+original-videos/
+compressed-videos/
+need-old-videos/
+need-compressed-videos/
+OU1-old-videos/
+OU1-compressed-videos/
+OU2-old/
+OU2-compressed/
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
